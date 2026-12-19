@@ -16,7 +16,7 @@ const FME_CONFIG = {
      Open the site > choose TEACHER > tap "Create or change teacher password".
      Type the password you want, copy the code it shows, and paste it
      between the quotes below. (Use a long password.)                    */
-  TEACHER_PASSWORD_HASH: '',
+  TEACHER_PASSWORD_HASH: '4473324964776216',
 
   /* A secret word used to make each student's PIN. Change it to anything.
      (If you change it, ALL automatic PINs change.)                       */
